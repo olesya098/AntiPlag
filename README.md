@@ -1,4 +1,4 @@
-<img width="1080" height="2412" alt="Screenshot_2026-12-09-09-35-21-48_76ab88ec5ca0d34577eaec60b1f9a6d6" src="https://github.com/user-attachments/assets/03340626-8179-488b-983c-af5ec8406c52" /><img width="1080" height="2412" alt="Screenshot_2026-12-09-09-56-08-81_76ab88ec5ca0d34577eaec60b1f9a6d6" src="https://github.com/user-attachments/assets/ff47ddc9-a33e-4465-b2c6-78e58be95b95" />
+
 ## AntiPlag – Мобильное приложение для проверки файлов на плагиат с помощью нейросетевых технологий 📱
 
 ## 📌 О проекте
